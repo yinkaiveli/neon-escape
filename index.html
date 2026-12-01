@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEON ESCAPE — 60 Seconds to Survive</title>
+<meta name="theme-color" content="#070915">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<main>
+  <header><div><small>ARCADE / SURVIVAL</small><h1>NEON <em>ESCAPE</em></h1></div><div class="best">PERSONAL BEST <b id="best">00000</b></div></header>
+  <section class="arena" aria-label="Game arena">
+    <canvas id="field" width="1200" height="660"></canvas>
+    <div class="hud"><div>INTEGRITY <b id="hp">◆◆◆</b></div><div class="clock"><b id="time">60.0</b><small>SECONDS LEFT</small></div><div>SCORE <b id="score">00000</b></div></div>
+    <div id="screen" class="screen"><div class="panel"><small id="eyebrow">SURVIVAL PROTOCOL</small><h2 id="headline">60 seconds<br>to survive.</h2><p id="message">Outrun the swarm. Grab upgrades. Stay alive until extraction.</p><button id="start">Enter the arena <span>↵</span></button></div></div>
+    <div class="bottom"><div>DASH <progress id="dash" max="1" value="1"></progress></div><div id="phase">WAVE 01</div></div>
+  </section>
+  <div class="touch-controls" aria-label="Touch controls">
+    <div id="joystick" role="img" aria-label="Movement joystick"><span></span></div>
+    <button id="touchPause" type="button">Pause</button>
+    <button id="touchDash" type="button">Dash</button>
+  </div>
+  <footer><span><kbd>WASD</kbd> / <kbd>↑↓←→</kbd> Move</span><span><kbd>SPACE</kbd> Dash</span><span><kbd>P</kbd> Pause</span><span>Gamepad: stick / D-pad, A to dash, Start to pause</span><span class="legend">◆ Shield &nbsp; ✚ Repair &nbsp; ✦ Pulse</span></footer>
+</main>
+<script src="game.js"></script>
+</html>
